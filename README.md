@@ -158,3 +158,6 @@ See https://github.com/zymbia-carpm/garagepro_sdk/releases/tag/v0.17.0
 
 ### Version 68 (0.18.0)
 See https://github.com/zymbia-carpm/garagepro_sdk/releases/tag/v0.18.0
+
+### Version 69 (0.18.1)
+See https://github.com/zymbia-carpm/garagepro_sdk/releases/tag/v0.18.1
